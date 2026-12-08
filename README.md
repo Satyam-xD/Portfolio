@@ -88,4 +88,4 @@ A high-performance, interactive personal website showcasing projects and skills.
 * **Location**: Lakhimpur Kheri, UP, India
 * **GitHub**: [@Satyam-xD](https://github.com/Satyam-xD)
 * **LinkedIn**: [Satyam Katiyar](https://www.linkedin.com/in/satyam-katiyar-139478327)
-* **Resume**: [View Resume](https://drive.google.com/file/d/1lLoeYpM6Oy_YUAFa_5nkOg5jbe6lVLMm/view?usp=sharing)
+* **Resume**: [View Resume](https://drive.google.com/file/d/1h2ZHfvwHWLtbP1VnV6EcAoaa1DccvcJQ/view?usp=drivesdk)
